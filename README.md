@@ -44,6 +44,12 @@ Install steps for these cores, and the modified Main that TurboGrafx16, MegaCD a
 | [TurboGrafx16 with Pause](https://github.com/Bruc3Dev573/TurboGrafx16_MiSTer/tree/pause) | Savestates v0.2.0-pre2 plus a mappable Pause button that also stops CD music | [v0.2.0-pre2-pause](https://github.com/Bruc3Dev573/TurboGrafx16_MiSTer/releases/tag/v0.2.0-pre2-pause) | [RBF](https://github.com/Bruc3Dev573/TurboGrafx16_MiSTer/releases/download/v0.2.0-pre2-pause/TurboGrafx16_SS_pause_20261116.rbf) | [Disc images](https://github.com/Bruc3Dev573/Main_MiSTer/releases/download/20261203-pcecd-savestates/MiSTer) · [Physical drive](https://github.com/Bruc3Dev573/Main_MiSTer_Physical_Disc/releases/download/v2.11.0-pcecd-savestates/MiSTer_Physical-CD) | Older test build. Main needed only for CD games. [Current core without Pause](#savestate-cores) |
 | [C64 with Pause](https://github.com/Bruc3Dev573/C64_MiSTer/tree/pause) | Savestates v0.1.0-pre2 plus a mappable Pause button (also the keyboard Pause/Break key) that stops the machine, drives and tape included | [v0.1.0-pre2-pause](https://github.com/Bruc3Dev573/C64_MiSTer/releases/tag/v0.1.0-pre2-pause) | [RBF](https://github.com/Bruc3Dev573/C64_MiSTer/releases/download/v0.1.0-pre2-pause/C64_SS_pause_20261119.rbf) | [SD slots](https://github.com/Bruc3Dev573/Main_MiSTer/releases/download/20261203-c64-savestates-r3/MiSTer) | One-off build based on v0.1.0-pre2 |
 
+### Tools
+
+| Tool | What it does | Release notes | Download | Status |
+|---|---|---|---|---|
+| [MiSTerShots](https://github.com/Bruc3Dev573/MiSTerShots) | Gallery for the raw screenshots on the SD card: browse and search them by core and game, and see each one full screen with its original pixels and its console's 15 kHz timing, on HDMI and CRT. Core derived from [Groovy_MiSTer](https://github.com/psakhis/Groovy_MiSTer) by psakhis | [v2026.12.30.5](https://github.com/Bruc3Dev573/MiSTerShots/releases/tag/v2026.12.30.5) | [ZIP](https://github.com/Bruc3Dev573/MiSTerShots/releases/download/v2026.12.30.5/MiSTerShots-2026.12.30.5.zip) | Test build. Works with the official Main. Tested on HDMI, not yet on a real CRT |
+
 ### Merged upstream
 
 - [SNES](https://github.com/MiSTer-devel/SNES_MiSTer): savestates for CX4 games (Mega Man X2 and X3), merged in [PR #487](https://github.com/MiSTer-devel/SNES_MiSTer/pull/487), part of the official core since release 20260823.
